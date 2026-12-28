@@ -23,7 +23,7 @@ const {
   description,
   canonical,
   ogType = "website",
-  ogImage = "https://acme.bot/logo/logo-small-wide.svg",
+  ogImage = absolute("images/research-og.png"),
   jsonLd = [],
   noindex = false,
 } = Astro.props
@@ -39,7 +39,8 @@ const {
     {noindex && <meta name="robots" content="noindex" />}
     <meta name="color-scheme" content="dark" />
     <meta name="theme-color" content="#2f3237" />
-    <link rel="icon" type="image/x-icon" href="https://acme.bot/favicon-acme.ico" />
+    <link rel="icon" type="image/x-icon" href={path("favicon.ico")} />
+    <link rel="apple-touch-icon" href={path("logo/icon-256-dark.png")} />
     <link rel="alternate" type="application/rss+xml" title="ACME.BOT Research" href={absolute("rss.xml")} />
     <link rel="preload" href={path("fonts/JetBrainsMono-latin.woff2")} as="font" type="font/woff2" crossorigin />
 

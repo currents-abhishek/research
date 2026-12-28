@@ -19,9 +19,14 @@ export const path = (p = "") => {
 /** Absolute URL under the base. */
 export const absolute = (p = "") => `${SITE}${path(p)}`
 
-// Intrinsic size of https://acme.bot/logo/logo-small-wide.svg (viewBox 59.69 × 10.96mm,
-// scaled ×20). Only the aspect ratio matters: the chrome CSS sets the rendered height.
-export const LOGO_SIZE = 'width="1194" height="219"'
+// The pixel logo, dark variant (this site is dark only). Copied from frontend-agents
+// public/logo; bundled because acme.bot does not serve the new files yet. The synced
+// WordPress chrome still points at the old logo, so header and footer swap it in here.
+// Size is the SVG's viewBox: only the aspect ratio matters, CSS sets the height.
+const OLD_LOGO = "https://acme.bot/logo/logo-small-wide.svg"
+const LOGO_SIZE = 'width="314" height="52"'
+export const withLogo = (html: string, imgClass: string) =>
+  html.replaceAll(OLD_LOGO, path("logo/lockup-dark.svg")).replace(`class="${imgClass}"`, `class="${imgClass}" ${LOGO_SIZE}`)
 
 export type Research = CollectionEntry<"research">
 

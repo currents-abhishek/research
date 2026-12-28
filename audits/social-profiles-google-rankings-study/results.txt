@@ -1,0 +1,51 @@
+raw rows 2280, social-platform rows 230, unique query-site rows 1766, no homepage 271, no authority 27, analysed 1468, sites 1209, queries 70
+
+CLAIM 1: platforms vs none (n=1468)
+   raw             1 +1.29 [-10.03, +12.61] n=58  2-3 +5.56 [-0.36, +11.47] n=286  4+ +9.15 [+4.10, +14.20] n=829
+   authority       1 +1.70 [-9.30, +12.70] n=58  2-3 +6.00 [+0.21, +11.80] n=286  4+ +7.36 [+2.18, +12.54] n=829
+   authority+page  1 +1.26 [-9.71, +12.24] n=58  2-3 +4.98 [-1.07, +11.03] n=286  4+ +6.36 [+0.72, +12.00] n=829
+
+CLAIM 2: per extra platform (n=1468)
+   raw             per platform +1.39 [+0.56, +2.21] n=1173
+   authority       per platform +0.93 [+0.05, +1.80] n=1173
+   authority+page  per platform +0.70 [-0.26, +1.66] n=1173
+
+CLAIM 3: largest third (n=490)
+   authority       1 +7.97 [-24.09, +40.03] n=13  2-3 -1.66 [-13.25, +9.94] n=51  4+ +4.15 [-4.24, +12.54] n=330
+   authority+page  1 +11.99 [-20.77, +44.75] n=13  2-3 -3.21 [-15.54, +9.12] n=51  4+ +2.26 [-7.11, +11.63] n=330
+
+CLAIM 3: middle third (n=489)
+   authority       1 +2.53 [-20.05, +25.11] n=11  2-3 +2.03 [-8.46, +12.52] n=78  4+ +5.78 [-3.67, +15.24] n=321
+   authority+page  1 +1.10 [-21.64, +23.85] n=11  2-3 +2.47 [-8.34, +13.28] n=78  4+ +6.66 [-3.46, +16.79] n=321
+
+CLAIM 3: smallest third (n=489)
+   authority       1 +2.19 [-9.92, +14.29] n=34  2-3 +10.21 [+1.00, +19.41] n=157  4+ +12.49 [+3.23, +21.74] n=178
+   authority+page  1 +1.67 [-10.26, +13.61] n=34  2-3 +9.38 [+0.21, +18.55] n=157  4+ +11.67 [+2.32, +21.02] n=178
+
+CLAIMS 4-5: YouTube vs no channel (n=1468)
+   raw             active +6.20 [+2.21, +10.19] n=551  dormant +0.36 [-5.03, +5.75] n=206  dead +0.64 [-17.54, +18.82] n=12  unknown +1.62 [-12.82, +16.06] n=21
+   authority       active +3.41 [-0.79, +7.61] n=551  dormant +0.20 [-5.19, +5.60] n=206  dead +1.13 [-17.08, +19.34] n=12  unknown +0.73 [-12.92, +14.39] n=21
+   authority+page  active +2.21 [-2.17, +6.58] n=551  dormant -0.38 [-5.86, +5.11] n=206  dead +0.11 [-17.90, +18.12] n=12  unknown -0.93 [-14.29, +12.42] n=21
+
+CLAIM 4 direct: active minus dormant (n=757)
+   raw             active +5.87 [+0.34, +11.41] n=551
+   authority       active +5.29 [-0.56, +11.14] n=551
+   authority+page  active +4.42 [-1.40, +10.23] n=551
+dead-link sites 12
+
+EXTRA, not in the plan
+
+visible links only (n=1468)
+   authority+page  1 -1.14 [-10.46, +8.19] n=72  2-3 -0.59 [-6.06, +4.88] n=303  4+ +2.73 [-2.26, +7.71] n=720
+
+drop zero-link homepages under 100 words (likely JS-only) (n=1420)
+   authority+page  1 +1.07 [-9.88, +12.01] n=58  2-3 +4.72 [-1.42, +10.85] n=286  4+ +5.84 [+0.15, +11.52] n=829
+
+top 30 only (n=896)
+   authority+page  1 +0.00 [-4.26, +4.27] n=31  2-3 -1.42 [-3.98, +1.14] n=179  4+ -1.19 [-3.46, +1.09] n=534
+
+4+ minus 2-3 (n=1115)
+   authority+page  4+ +2.48 [-2.44, +7.39] n=829
+
+study's taper: 5-6 vs none (n=809)
+   authority+page  5-6 +4.40 [-1.93, +10.74] n=514

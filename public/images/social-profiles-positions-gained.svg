@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" role="img" aria-label="Google positions gained by sites with 2-3 social profiles over sites with none"><style>
+.axis{stroke:#c8cace;stroke-width:1.5;stroke-dasharray:5 4}
+text{fill:#c8cace;font-family:"JetBrains Mono",ui-monospace,Menlo,monospace;font-size:14px}
+.big{fill:#fafafa;font-size:40px;font-weight:700;letter-spacing:-2px}.lbl{fill:#fafafa;font-size:16px;font-weight:600}
+</style><rect width="760" height="260" fill="#2f3237"/>
+<text x="24" y="32">Google positions gained vs sites with no profiles</text>
+<path fill="#3987e5" d="M58,190V148.8q0,-5 5,-5h74q5,0 5,5V190Z"/><text class="big" x="153" y="173.8">+3.3</text>
+<text class="lbl" x="100" y="217" text-anchor="middle">Ism's study</text><text x="100" y="237" text-anchor="middle">all sites</text>
+<path fill="#d95926" d="M298,190V125.0q0,-5 5,-5h74q5,0 5,5V190Z"/><text class="big" x="393" y="150.0">+5.0</text>
+<text class="lbl" x="340" y="217" text-anchor="middle">Our test</text><text x="340" y="237" text-anchor="middle">all sites</text>
+<path fill="#d95926" d="M538,190V63.4q0,-5 5,-5h74q5,0 5,5V190Z"/><text class="big" x="633" y="88.4">+9.4</text>
+<text class="lbl" x="580" y="217" text-anchor="middle">Our test</text><text x="580" y="237" text-anchor="middle">smallest third of sites</text>
+<line class="axis" x1="24" x2="736" y1="190" y2="190"/></svg>

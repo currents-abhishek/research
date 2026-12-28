@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "./BaseLayout.astro"
 import ArticleMeta from "../components/ArticleMeta.astro"
+import SourceCredit from "../components/SourceCredit.astro"
 import Citations from "../components/Citations.astro"
 import { absolute, path, readingTime, type Research } from "../lib/site"
 import { topic } from "../lib/topics"
@@ -8,18 +9,21 @@ import { graph, organization, person, ORGANIZATION_ID, PERSON_ID } from "../lib/
 
 interface Props { entry: Research }
 const { entry } = Astro.props
-const { title, description, deck, publishDate, updatedDate, topics, heroImage, citations, canonicalUrl } = entry.data
+const { title, description, deck, publishDate, updatedDate, topics, heroImage, citations, canonicalUrl, source } = entry.data
 const url = absolute(entry.id)
 const canonical = canonicalUrl ?? url
 const minutes = readingTime(entry)
 const image = heroImage ? (/^https?:/.test(heroImage) ? heroImage : `https://acme.bot${path(heroImage)}`) : undefined
 
-// Research is bylined: these are original studies with a named researcher
+// Our own research is bylined: these are original studies with a named researcher
 // behind them, so author is the Person and publisher is the Organization.
 // (/blog is the other way round — the agent drafts and Abhishek edits — which
 // is why that graph sets author=Organization, editor=Person. Each mirrors its
 // own visible byline; a graph that contradicts the page it sits on is the one
 // thing that gets the whole block discounted.)
+//
+// A third-party audit (`source` set) keeps that author, who wrote the audit,
+// and points at the original study and its author through isBasedOn.
 //
 // One @graph rather than separate top-level objects so the @id references
 // below resolve within the page.
@@ -39,6 +43,16 @@ const jsonLd = [
       ...(topics.length ? { keywords: topics.map((t) => topic(t).name).join(", ") } : {}),
       author: { "@id": PERSON_ID },
       publisher: { "@id": ORGANIZATION_ID },
+      ...(source
+        ? {
+            isBasedOn: {
+              "@type": "Article",
+              name: source.title,
+              url: source.url,
+              author: { "@type": "Person", name: source.author, ...(source.authorUrl ? { url: source.authorUrl } : {}) },
+            },
+          }
+        : {}),
     },
     {
       // Mirrors the plugin's B7 shape: ACME.BOT › Research › article (last crumb has no URL).
@@ -53,13 +67,14 @@ const jsonLd = [
   ),
 ]
 ---
-<BaseLayout title={`${title} — ACME.BOT Research`} {description} {canonical} ogType="article" ogImage={image} {jsonLd}>
+<BaseLayout title={`${title} — ${source ? "Third-party research audit, ACME.BOT" : "ACME.BOT Research"}`} {description} {canonical} ogType="article" ogImage={image} {jsonLd}>
   <article class="column">
     <header class="article-head">
       <p class="eyebrow"><a href={path()}>← Research</a></p>
       <h1>{title}</h1>
       <p class="deck">{deck ?? description}</p>
-      <ArticleMeta {publishDate} {updatedDate} readingTime={minutes} {topics} byline />
+      <ArticleMeta {publishDate} {updatedDate} readingTime={minutes} {topics} byline audit={!!source} />
+      {source && <SourceCredit {source} />}
     </header>
     {heroImage && (
       <div class="article-hero">

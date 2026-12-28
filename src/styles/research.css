@@ -145,11 +145,14 @@ a:hover { text-decoration: underline; }
 }
 .listing-head p { margin: 0; color: var(--research-prose); font-weight: var(--weight-prose); max-width: 56ch; text-wrap: pretty; }
 .listing-head .accent-rule { width: 2.5rem; height: 2px; background: var(--highlight); margin: 1.5rem 0 0; }
+.listing-section { padding-top: 3rem; }
+.listing-section > h2 { font-size: var(--doc-h2); font-weight: 600; letter-spacing: -0.01em; line-height: 1.25; margin: 0 0 0.4rem; }
+.listing-section > .caption { margin: 0; }
 .listing { list-style: none; margin: 0; padding: 0; }
 .listing li { padding: 2rem 0; border-bottom: 1px solid var(--border); }
-.listing h2 { font-size: var(--doc-h3); font-weight: 600; letter-spacing: -0.01em; line-height: 1.3; margin: 0 0 0.5rem; text-wrap: balance; }
-.listing h2 a { color: var(--foreground); }
-.listing h2 a:hover { color: var(--highlight); text-decoration: none; }
+.listing h3 { font-size: var(--doc-h3); font-weight: 600; letter-spacing: -0.01em; line-height: 1.3; margin: 0 0 0.5rem; text-wrap: balance; }
+.listing h3 a { color: var(--foreground); }
+.listing h3 a:hover { color: var(--highlight); text-decoration: none; }
 .listing .deck { margin: 0 0 0.75rem; color: var(--research-prose); font-weight: var(--weight-prose); letter-spacing: -0.01em; text-wrap: pretty; }
 .listing-empty { padding: 3rem 0; color: var(--muted-foreground); }
 .listing-foot { padding: 2rem 0 0; }
@@ -383,6 +386,8 @@ a:hover { text-decoration: underline; }
 .callout .eyebrow { margin-bottom: 0.5rem; }
 .callout > :last-child { margin-bottom: 0; }
 .callout p { margin: 0 0 0.75em; }
+.source-credit { margin: 1.5rem 0 0; }
+.source-credit a { text-decoration: underline; text-underline-offset: 0.2em; }
 
 /* Stat tiles */
 .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 0.75rem; margin: 2em 0; }
@@ -444,3 +449,6 @@ a:hover { text-decoration: underline; }
   .acmebot-site-header, .acmebot-site-footer { display: none; }
   body { background: #fff; color: #000; }
 }
+
+/* Pixel logo: drawn on a 2-unit grid in a 52-unit box, so 26px puts one art pixel on one screen pixel. */
+.acmebot-site-header .acmebot-brand__logo, .acmebot-site-footer .acmebot-footer-brand__logo { height: 26px; }

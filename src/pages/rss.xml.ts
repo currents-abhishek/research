@@ -6,10 +6,11 @@ export async function GET(_ctx: APIContext) {
   const posts = await publishedResearch()
   return rss({
     title: "ACME.BOT Research",
-    description: "Original data studies from ACME.BOT on answer engines and organic search.",
+    description: "Original data studies from ACME.BOT on answer engines and organic search, plus audits of third-party research.",
     site: absolute(),
     items: posts.map((p) => ({
-      title: p.data.title,
+      // Feed readers show no section heading, so the title carries the label.
+      title: p.data.source ? `Third-party research, audited: ${p.data.title}` : p.data.title,
       description: p.data.description,
       pubDate: p.data.publishDate,
       link: absolute(p.id),

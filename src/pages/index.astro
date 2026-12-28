@@ -5,9 +5,14 @@ import { absolute, path, publishedResearch, readingTime } from "../lib/site"
 import { graph, organization, person, ORGANIZATION_ID } from "../lib/entity"
 
 const posts = await publishedResearch()
+// `source` in frontmatter marks our audit of someone else's study.
+const sections = [
+  { id: "our-research", heading: "Our research", note: "Studies we ran ourselves, on data we collected.", posts: posts.filter((p) => !p.data.source) },
+  { id: "third-party-research", heading: "Third-party research", note: "Studies run by other people. We test the main claim before publishing, and link to the original.", posts: posts.filter((p) => p.data.source) },
+].filter((s) => s.posts.length > 0)
 const title = "Research — ACME.BOT"
 const description =
-  "Original data studies from ACME.BOT on how answer engines and search actually rank, cite, and surface content."
+  "Original data studies from ACME.BOT on how answer engines and search actually rank, cite, and surface content, plus audits of third-party research."
 const jsonLd = [
   graph(
     person,
@@ -36,15 +41,22 @@ const jsonLd = [
     {posts.length === 0 ? (
       <p class="listing-empty">Nothing published yet.</p>
     ) : (
-      <ol class="listing" reversed>
-        {posts.map((p) => (
-          <li>
-            <h2><a href={path(p.id)}>{p.data.title}</a></h2>
-            <p class="deck">{p.data.description}</p>
-            <ArticleMeta publishDate={p.data.publishDate} updatedDate={p.data.updatedDate} readingTime={readingTime(p)} topics={p.data.topics} />
-          </li>
-        ))}
-      </ol>
+      sections.map((s) => (
+        <section class="listing-section" aria-labelledby={s.id}>
+          <h2 id={s.id}>{s.heading}</h2>
+          <p class="caption">{s.note}</p>
+          <ol class="listing" reversed>
+            {s.posts.map((p) => (
+              <li>
+                {p.data.source && <p class="eyebrow">Third-party research · {p.data.source.author}{p.data.source.audit && ` · Audit: ${p.data.source.audit.verdict}`}</p>}
+                <h3><a href={path(p.id)}>{p.data.title}</a></h3>
+                <p class="deck">{p.data.description}</p>
+                <ArticleMeta publishDate={p.data.publishDate} updatedDate={p.data.updatedDate} readingTime={readingTime(p)} topics={p.data.topics} />
+              </li>
+            ))}
+          </ol>
+        </section>
+      ))
     )}
     <p class="listing-foot meta"><a href={path("rss.xml")}>RSS</a><a href="/blog/">The AI SEO Blog</a></p>
   </section>

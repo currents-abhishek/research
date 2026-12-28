@@ -1,0 +1,21 @@
+---
+// Credit and verdict box at the top of a third-party audit, from `source` frontmatter.
+import { fmtDate } from "../lib/site"
+interface Props {
+  source: {
+    title: string; author: string; url: string; authorUrl?: string
+    rawDataPublished: boolean; audit?: { verdict: string; date: Date }
+  }
+}
+const { source } = Astro.props
+---
+<aside class="callout source-credit" role="note">
+  <p class="eyebrow">Third-party research, audited by us</p>
+  <p>
+    The original study is <a href={source.url} rel="noopener">{source.title}</a> by{" "}
+    {source.authorUrl ? <a href={source.authorUrl} rel="noopener">{source.author}</a> : source.author}.
+    This page is our review of it.
+  </p>
+  {source.audit && <p><b>Our verdict on the main claim: {source.audit.verdict}</b> ({fmtDate(source.audit.date)}).</p>}
+  {!source.rawDataPublished && <p>The raw data has not been published, so we tested the claim on our own sample.</p>}
+</aside>
