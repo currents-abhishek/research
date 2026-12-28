@@ -1,0 +1,7 @@
+same question asked again: overlap 68.2 (63.2 to 73.1)
+persona: overlap 45.2 (41.0 to 49.4) | drop 23.0 (19.1 to 27.4) -> real change
+country: overlap 49.4 (43.3 to 55.3) | drop 18.8 (13.0 to 25.2) -> real change
+engine: overlap 52.3 (47.2 to 57.7) | drop 15.8 (12.6 to 19.2) -> real change
+day: overlap 67.2 (63.7 to 70.6) | drop 1.0 (-2.6 to 4.6) -> no meaningful change
+verdict: confirmed
+three or more brands in all five lists: 46 of 120

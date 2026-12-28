@@ -338,6 +338,11 @@ a:hover { text-decoration: underline; }
   line-height: 1.45;
   font-variant-numeric: tabular-nums;
 }
+/* Tables of up to three columns fit a phone, so they don't need the scroll width. */
+@media (max-width: 40rem) {
+  .prose table:not(:has(tr > :nth-child(4))) { min-width: 0; }
+  .prose table:not(:has(tr > :nth-child(4))) :is(th, td) { padding-inline: 0.6rem; }
+}
 .prose thead th {
   position: sticky; top: 0;
   background: var(--card);

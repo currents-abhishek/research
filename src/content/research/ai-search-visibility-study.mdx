@@ -1,0 +1,69 @@
+---
+title: "AI search visibility tends to change with the persona, country or engine"
+description: "Our audit of AirOps' 2026 AI search report. Changing the persona, country or engine changed which brands AI answers name. Waiting a day didn't, beyond a plain repeat."
+deck: "In Jason Saltzman's AirOps report, changing one dimension can shift the brand names in AI answers. We tested this on 40 buyer questions in ChatGPT, Gemini and Google AI Mode. We see it with the persona, country and engine, but not when we wait a day."
+publishDate: 2026-12-28
+topics: [answer-engine-optimization]
+source:
+  title: "What the hell happened in AI search in 2026?"
+  author: "Jason Saltzman"
+  url: "https://www.airops.com/research/what-happened-in-ai-search-in-2026"
+  authorUrl: "https://www.airops.com/people/jason-saltzman"
+  rawDataPublished: false
+  audit:
+    verdict: supported
+    date: 2026-12-28
+---
+
+**What this means for us:** one check on one engine simply isn't enough. It seems worth keeping
+up with our own AI search visibility across engines, countries and personas.
+
+<Figure src="/images/ai-search-visibility-brand-overlap.svg" alt="Bar chart of the share of brands two AI answers have in common after one change. New persona: 45%. US to UK: 49%. Other engine: 52%. Next day: 67%. Dashed line, the same question asked again: 68%." label="Figure 1" caption="The bars represent the percentage of common brands between two answers after we change one thing. The dashed line represents the same question, but asked again. A new persona, country or engine all fall well below it, but waiting a day doesn't." />
+
+## The main point of the study
+
+Here, we're measuring the brands named in both answers as a share of the brands named in either,
+with the 95% range in brackets.
+
+| Change | AirOps | Our test |
+|:--|--:|--:|
+| <mark>Persona added</mark> | <mark>22%</mark> | <mark>45% (41–49)</mark> |
+| Country | 33% | 49% (43–55) |
+| Engine | 23% | 52% (47–58) |
+| Next day | 37% | 67% (64–71) |
+| None (repeat) | – | 68% (63–73) |
+
+- **The persona changes the list the most,** in part because those answers name fewer
+  brands (about 5, compared to 6 or 7).
+- **Where we differ from AirOps is waiting a day.** They saw 37% in common, we saw 67%,
+  roughly the same as asking again immediately (68%).
+- **While our overlaps are higher in every row**, we can't compare levels directly because
+  AirOps' questions aren't published.
+- **Here's why we chose "supported":** at least three of the four changes had to reduce overlap by
+  five or more points beyond asking again. Three met this standard: persona, country and engine.
+
+## How we test
+
+- We created 40 US buyer questions, half business and half consumer, and none named a brand.
+- Each engine was asked all 40 five times: twice within minutes, once with a persona, once
+  from the UK, and once the following day. That's 600 answers.
+
+## Other side claims
+
+These don't impact our verdict.
+
+- **Asking again does change the list.** Two identical requests share 68% of their brands, so
+  AI brand monitoring can't rely on a single read.
+- **"There is no simple playbook":** in 38% of cases, three or more brands were in all five lists.
+
+## Caveats
+
+- **AirOps' raw data isn't publicly available**, so we couldn't verify the math.
+- **We've only tested which brands get named**, not where engines are looking or what they trust.
+- **This is a small test:** one persona per question, one day's wait, and one other country where
+  some brands aren't sold.
+- **An AI model listed the brands**, and about 10 of the 185 or so names we checked looked wrong.
+- **AirOps sells AI search software**, and Saltzman leads its research.
+
+Read [Jason Saltzman's original report at AirOps](https://www.airops.com/research/what-happened-in-ai-search-in-2026)
+or [download our data](/research/data-2026-12-28-ai-search-visibility.csv) in CSV format

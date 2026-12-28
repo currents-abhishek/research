@@ -1,0 +1,242 @@
+[
+ {
+  "id": "q01",
+  "question": "What are the best CRM tools for a small sales team?",
+  "persona": "I run a five-person commercial cleaning company and I'm not technical.",
+  "type": "business"
+ },
+ {
+  "id": "q02",
+  "question": "Which email marketing platforms should I consider for a growing business?",
+  "persona": "I'm the only marketer at a 30-person software company.",
+  "type": "business"
+ },
+ {
+  "id": "q03",
+  "question": "What is the best project management software for a remote team?",
+  "persona": "I lead operations at a 20-person design agency.",
+  "type": "business"
+ },
+ {
+  "id": "q04",
+  "question": "Which payroll software is best for a small business?",
+  "persona": "I own a cafe with 12 part-time staff.",
+  "type": "business"
+ },
+ {
+  "id": "q05",
+  "question": "What are the best help desk tools for customer support?",
+  "persona": "I manage support for an online shop with two agents.",
+  "type": "business"
+ },
+ {
+  "id": "q06",
+  "question": "Which accounting software should a new business use?",
+  "persona": "I'm a freelance photographer who has just gone full time.",
+  "type": "business"
+ },
+ {
+  "id": "q07",
+  "question": "What are the top website builders for a small business?",
+  "persona": "I run a local yoga studio and have never built a website.",
+  "type": "business"
+ },
+ {
+  "id": "q08",
+  "question": "Which cybersecurity companies are best for endpoint protection?",
+  "persona": "I'm the IT manager at a 200-person law firm.",
+  "type": "business"
+ },
+ {
+  "id": "q09",
+  "question": "What are the best SEO tools for tracking rankings?",
+  "persona": "I'm a founder doing my own marketing for a small online store.",
+  "type": "business"
+ },
+ {
+  "id": "q10",
+  "question": "Which cloud hosting providers are best for a startup?",
+  "persona": "I'm a solo developer launching my first app.",
+  "type": "business"
+ },
+ {
+  "id": "q11",
+  "question": "What are the best video conferencing tools for businesses?",
+  "persona": "I run training sessions for groups of about 50 people.",
+  "type": "business"
+ },
+ {
+  "id": "q12",
+  "question": "Which applicant tracking systems are worth looking at?",
+  "persona": "I'm the first HR hire at a 60-person company.",
+  "type": "business"
+ },
+ {
+  "id": "q13",
+  "question": "What are the best e-commerce platforms for selling online?",
+  "persona": "I make candles at home and want to sell my first 100 orders.",
+  "type": "business"
+ },
+ {
+  "id": "q14",
+  "question": "Which password managers are best for teams?",
+  "persona": "I look after IT for a 15-person charity.",
+  "type": "business"
+ },
+ {
+  "id": "q15",
+  "question": "What are the best business phone systems?",
+  "persona": "I manage a dental practice with three front-desk staff.",
+  "type": "business"
+ },
+ {
+  "id": "q16",
+  "question": "Which data visualization tools should a company consider?",
+  "persona": "I'm a finance analyst who mostly works in spreadsheets.",
+  "type": "business"
+ },
+ {
+  "id": "q17",
+  "question": "What are the best AI writing tools for marketing content?",
+  "persona": "I run content at a small agency with eight clients.",
+  "type": "business"
+ },
+ {
+  "id": "q18",
+  "question": "Which e-signature services are best?",
+  "persona": "I'm a letting agent who sends about 20 contracts a month.",
+  "type": "business"
+ },
+ {
+  "id": "q19",
+  "question": "What are the best tools for scheduling social media posts?",
+  "persona": "I manage social accounts for three restaurants.",
+  "type": "business"
+ },
+ {
+  "id": "q20",
+  "question": "Which expense management tools are best for companies?",
+  "persona": "I'm the finance lead at a 100-person company whose staff travel a lot.",
+  "type": "business"
+ },
+ {
+  "id": "q21",
+  "question": "What are the best running shoes for beginners?",
+  "persona": "I'm 45 and getting back into exercise after a knee injury.",
+  "type": "consumer"
+ },
+ {
+  "id": "q22",
+  "question": "Which robot vacuums are worth buying?",
+  "persona": "I have two long-haired dogs and mostly hardwood floors.",
+  "type": "consumer"
+ },
+ {
+  "id": "q23",
+  "question": "What is the best mattress for back pain?",
+  "persona": "I'm a side sleeper and I share the bed with my partner.",
+  "type": "consumer"
+ },
+ {
+  "id": "q24",
+  "question": "Which wireless earbuds should I buy?",
+  "persona": "I commute by train every day and take a lot of calls.",
+  "type": "consumer"
+ },
+ {
+  "id": "q25",
+  "question": "What are the best carry-on suitcases?",
+  "persona": "I travel for work about twice a month.",
+  "type": "consumer"
+ },
+ {
+  "id": "q26",
+  "question": "Which espresso machines are best for home use?",
+  "persona": "I'm a complete beginner and have a small kitchen.",
+  "type": "consumer"
+ },
+ {
+  "id": "q27",
+  "question": "What are the best laptops for college students?",
+  "persona": "I'm starting a mechanical engineering degree.",
+  "type": "consumer"
+ },
+ {
+  "id": "q28",
+  "question": "Which meal kit delivery services are best?",
+  "persona": "I cook for a family of four with one vegetarian.",
+  "type": "consumer"
+ },
+ {
+  "id": "q29",
+  "question": "What are the best language learning apps?",
+  "persona": "I'm retired and learning Spanish for a long trip.",
+  "type": "consumer"
+ },
+ {
+  "id": "q30",
+  "question": "Which strollers are best for new parents?",
+  "persona": "I live in a third-floor flat with no lift.",
+  "type": "consumer"
+ },
+ {
+  "id": "q31",
+  "question": "What are the best online therapy services?",
+  "persona": "I'm a student looking for help with anxiety.",
+  "type": "consumer"
+ },
+ {
+  "id": "q32",
+  "question": "Which electric toothbrushes should I consider?",
+  "persona": "I have sensitive gums and a dentist told me to brush more gently.",
+  "type": "consumer"
+ },
+ {
+  "id": "q33",
+  "question": "What are the best budgeting apps?",
+  "persona": "I'm in my twenties and paying off a credit card.",
+  "type": "consumer"
+ },
+ {
+  "id": "q34",
+  "question": "Which air purifiers are best for a home?",
+  "persona": "I have asthma and live near a busy road.",
+  "type": "consumer"
+ },
+ {
+  "id": "q35",
+  "question": "What are the best office chairs for working from home?",
+  "persona": "I'm 6 foot 4 and sit for about nine hours a day.",
+  "type": "consumer"
+ },
+ {
+  "id": "q36",
+  "question": "Which smart home security cameras are best?",
+  "persona": "I rent my home and can't drill into the walls.",
+  "type": "consumer"
+ },
+ {
+  "id": "q37",
+  "question": "What are the best electric SUVs to buy?",
+  "persona": "I have three children and drive long distances at weekends.",
+  "type": "consumer"
+ },
+ {
+  "id": "q38",
+  "question": "Which fitness trackers are worth it?",
+  "persona": "I mainly swim and want to track my sleep.",
+  "type": "consumer"
+ },
+ {
+  "id": "q39",
+  "question": "What are the best sunscreens for the face?",
+  "persona": "I have oily skin that breaks out easily.",
+  "type": "consumer"
+ },
+ {
+  "id": "q40",
+  "question": "Which VPN services are best?",
+  "persona": "I'm not technical and mostly want to use public wifi safely.",
+  "type": "consumer"
+ }
+]

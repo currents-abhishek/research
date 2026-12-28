@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-label="How often ChatGPT added a year to its web search: all 69%, best X 81%, everything else 46%"><style>
+.axis{stroke:#c8cace;stroke-width:1.5;stroke-dasharray:5 4}
+text{fill:#c8cace;font-family:"JetBrains Mono",ui-monospace,Menlo,monospace;font-size:18px}
+.q{font-size:20px}.y{fill:#d95926;font-weight:700}.w{fill:#fafafa}
+.big{fill:#fafafa;font-size:44px;font-weight:700;letter-spacing:-2px}.lbl{fill:#fafafa;font-weight:600}
+</style><rect width="760" height="300" fill="#2f3237"/>
+<text x="24" y="34">How often ChatGPT adds a year you didn't type</text>
+<text x="24" y="66" class="q w">best dash cam <tspan fill="#c8cace">→</tspan> best dash cams <tspan class="y">2026</tspan> reviews…</text>
+<path fill="#d95926" d="M58,236V130.3q0,-5 5,-5h74q5,0 5,5V236Z"/><text class="big" x="153" y="159.3">69%</text>
+<text class="lbl" x="100" y="262" text-anchor="middle">All answers</text><text x="100" y="284" text-anchor="middle">with a search</text>
+<path fill="#d95926" d="M298,236V111.4q0,-5 5,-5h74q5,0 5,5V236Z"/><text class="big" x="393" y="140.4">81%</text>
+<text class="lbl" x="340" y="262" text-anchor="middle">“Best X”</text><text x="340" y="284" text-anchor="middle">questions</text>
+<path fill="#d95926" d="M538,236V166.9q0,-5 5,-5h74q5,0 5,5V236Z"/><text class="big" x="633" y="195.9">46%</text>
+<text class="lbl" x="580" y="262" text-anchor="middle">Everything</text><text x="580" y="284" text-anchor="middle">else</text>
+<line class="axis" x1="24" x2="736" y1="236" y2="236"/></svg>

@@ -1,0 +1,54 @@
+---
+title: "ChatGPT's query fan-out tends to add a year you never typed"
+description: "We asked ChatGPT 300 questions that name no year. When it searched the web, its query fan-out added one about 7 times in 10, nearly always 2026."
+deck: "Query fan-out is the set of web searches ChatGPT will do to answer your question. We asked it 300 random questions that didn't include a year. When it searched the web, it added a year about 7 times in 10, and nearly always 2026."
+publishDate: 2026-12-28
+topics: [answer-engine-optimization]
+---
+
+**What this means for us:** we'll keep the year current in our "best X" titles, and only
+update it when we refresh our content.
+
+<Figure src="/images/chatgpt-query-fan-out-years.svg" alt="Bar chart of how often ChatGPT added a year to its web search when the question had none. All answers with a search: 69%. Best X questions: 81%. Everything else: 46%. Example above the bars: best dash cam becomes best dash cams 2026 reviews and so on." label="Figure 1" caption="The bars show the percentage of answers in which ChatGPT included a year in their web search that wasn't included in the question. The first bar is all the answers that used a web search, and the other two break it down by “best X” questions and the rest. “Best X” is where it happens most." />
+
+## How often query fan-out adds a year
+
+Of our 300 questions, ChatGPT searched the web for 120, and answered 177
+[without searching](https://acme.bot/blog/how-chatgpt-decides-when-to-search-the-web-a-data-driven-investigation/).
+For 83 of those 120 (69%), at least one of their searches included a year we hadn't typed.
+The 95% range is in brackets.
+
+| Questions searched | Added a year |
+|:--|--:|
+| <mark>All (120)</mark> | <mark>69% (60 to 77)</mark> |
+| Best X (79) | 81% (71 to 88) |
+| Plain facts (27) | 52% (34 to 69) |
+| How to (14) | 36% (16 to 61) |
+
+- **"Best X" questions are the biggest driver:** without them, it's 46% (19 of 41), which is
+  almost a coin flip.
+- **It's almost always the current year,** with 82 out of 83 in 2026 and one in 2025.
+
+## How we test
+
+- We grabbed 300 random Google autocomplete searches in the US: 100 "best X", 100 "how to",
+  and 100 simple facts. None included a year, a date, or a word like "latest".
+- We then asked ChatGPT each one, signed out, on 28 December 2026, and recorded the searches.
+- We didn't include years that were part of a name (like model years for cars) or dates from
+  history.
+
+## Caveats
+
+- **This is 69% of the answers with a search, not 69% of all answers.** And for three
+  questions, searches weren't recorded.
+- **The "how to" questions are a little light,** with only 14 searched.
+- **Three searches could go either way,** because the year could be part of a name. Without
+  those, it's 67%.
+- **These are short, Google-style questions asked on one day,** and real chats can last much
+  longer.
+- **We don't know why ChatGPT adds the year,** and haven't checked whether it helps get newer
+  pages cited.
+
+[Download our data](/research/data-2026-12-28-chatgpt-query-fan-out-years.csv) in CSV format,
+try our free [query fan-out tool](https://acme.bot/tools/query-fan-out-tool), or read our
+[comparison of three engines](https://acme.bot/blog/fan-out-query-analysis-chatgpt-ai-overview-ai-mode/).
